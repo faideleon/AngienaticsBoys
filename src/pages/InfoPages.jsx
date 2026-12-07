@@ -14,6 +14,9 @@ export default function InfoPages({ userRoom, setUserRoom }) {
     setUserRoom(userRoomChoice);
 
     console.log("userChoice", userRoomChoice);
+    switch(userRoomChoice){
+      
+    }
     localStorage.setItem("userRoom", userRoomChoice);
   }
   return (

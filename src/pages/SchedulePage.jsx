@@ -4,6 +4,7 @@ import ScheduleCard from "../components/cards/ScheduleCard";
 import schedule from "../utils/schedule";
 import { todo } from "../data/todo";
 import { garbageRooms, cr1, cr2 } from "../data/rooms";
+import Penalty from "../components/layout/Penalty";
 
 export default function SchedulePage({ area }) {
   let rooms;
@@ -76,6 +77,8 @@ export default function SchedulePage({ area }) {
               }
             })}
           </ul>
+          <hr className=" border-[#24202078] mt-8" />
+          <Penalty className="mt-4"></Penalty>
         </div>
       </div>
 
